@@ -4,8 +4,6 @@
 
 A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient queries, and turn business questions into data-driven insights**.
 
----
-
 ## Summary
 
 -  **Project scope:** Built **3 analytical queries** that answer key questions about the data engineer job market  
