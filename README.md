@@ -1,8 +1,9 @@
-# Exploratory Data Analysis w/ SQL: Job Market Analytics
+# Data Analysis with SQL
+
+A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient queries, and turn business questions into data-driven insights**.
 
 ![EDA Project Overview](images/1_1_Project1_EDA.png)
 
-A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient queries, and turn business questions into data-driven insights**.
 
 ## Summary
 
@@ -35,11 +36,11 @@ By querying across these interconnected tables, I extracted insights about skill
 
 ## Tech Stack
 
--  **Query Engine:** DuckDB for fast OLAP-style analytical queries  
--  **Language:** SQL  
--  **Data Model:** Star schema with fact + dimension + bridge tables  
--  **Development:** VS Code for SQL editing + Terminal for DuckDB CLI  
--  **Version Control:** Git/GitHub for versioned SQL scripts  
+-  **Query Engine:** DuckDB
+- **Language:** SQL
+- **Data Model:** Star schema with fact + dimension + bridge tables  
+- **Development:** VS Code for SQL editing + Terminal for DuckDB CLI  
+- **Version Control:** Git/GitHub for versioned SQL scripts  
 
 
 ## Analysis Overview
@@ -53,6 +54,6 @@ By querying across these interconnected tables, I extracted insights about skill
 ### Key Insights
 
 -  Core languages: SQL and Python each appear in ~29,000 job postings, making them the most demanded skills
--  Cloud platforms: AWS and Azure are critical for modern data engineering roles
+-  Cloud platforms: AWS and Azure are critical for modern data engineering roles- 
 -  Infra & tooling: Kubernetes, Docker, and Terraform are associated with premium salaries
 -  Big data tools: Apache Spark shows strong demand with competitive compensation
